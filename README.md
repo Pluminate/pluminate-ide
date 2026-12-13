@@ -52,12 +52,18 @@ Grab the latest direct download from [pluminate.com/download.html](https://plumi
 
 ## Multi-Project Memory Snapshot
 
-Measured on **Apple M1 Pro (32 GB RAM, macOS)** counting the **entire process tree** (main `pluminate` process + integrated shell + Qt WebEngine helpers):
+![Pluminate vs Android Studio Memory Usage](benchmarks/memory-comparison.svg)
 
-| Scenario | Total RSS (Full Process Tree) | Extra RAM per Added Project |
-|---|---:|---:|
-| **1 project open** | 538.3 MB | — |
-| **4 projects open simultaneously** | 630.7 MB | **+30.8 MB / project** |
+Measured on **Apple M1 Pro (32 GB RAM, macOS)** via Activity Monitor and full process-tree RSS (including integrated shell + Qt WebEngine helpers):
+
+| Scenario | Memory | Notes |
+|---|---:|---|
+| **Pluminate** (IDE process, Activity Monitor) | **418.3 MB** | Native Rust + Qt 6 |
+| **Pluminate** (1 project, full process tree) | **538.3 MB** | Includes shell + QtWebEngine |
+| **Pluminate** (4 projects simultaneously, full tree) | **630.7 MB** | **+30.8 MB per added project** |
+| **Android Studio** (1 project, IDE process) | **2.57 GB** | ~6.3× Pluminate IDE process |
+
+> **Transparency note:** Shared Gradle build daemons (`java`) are excluded from both sides. When you opt in to Gradle/Kotlin LSP navigation in Pluminate, JetBrains' `intellij-server` runs on demand (~1.4–1.6 GB) and stays off by default until enabled per project.
 
 See [benchmarks/README.md](benchmarks/README.md) for the exact per-process breakdown and [benchmarks/measure_memory.py](benchmarks/measure_memory.py) to run the test on your own repositories.
 

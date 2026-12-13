@@ -17,7 +17,20 @@ We measure **total process-tree RSS** (the main IDE process plus every child pro
 
 ## Results
 
-### 1. Multi-Project Memory Scaling
+![Pluminate vs Android Studio Memory Usage](memory-comparison.svg)
+
+### 1. Side-by-Side Activity Monitor Snapshot (Active Session)
+
+Captured on the same **Apple M1 Pro (32 GB RAM, macOS)** machine from macOS Activity Monitor:
+
+| IDE Process | Memory | Notes |
+|---|---:|---|
+| **Pluminate** (IDE process) | **418.3 MB** | Native Rust + Qt 6 process |
+| **Android Studio** (1 project, IDE process) | **2.57 GB** | Main JVM IDE process (~6.3× Pluminate) |
+
+> **Transparency note on LSPs & build daemons:** Shared Gradle daemons (`java`) are excluded from both sides. When you opt in to Gradle/Kotlin LSP navigation in Pluminate, Pluminate launches JetBrains' `intellij-server` on demand (~1.4–1.6 GB)—it is off by default so you only pay that memory cost on projects where you explicitly enable it.
+
+### 2. Multi-Project Memory Scaling (Full Process Tree)
 
 | Scenario | Total RSS (Full Process Tree) | Delta vs. 1 Project | Extra RAM / Project |
 |---|---:|---:|---:|
@@ -37,7 +50,7 @@ We measure **total process-tree RSS** (the main IDE process plus every child pro
 
 ---
 
-### 2. Download Sizes (v0.2.0)
+### 3. Download Sizes (v0.2.0)
 
 | Platform | Package | Size |
 |---|---|---:|
