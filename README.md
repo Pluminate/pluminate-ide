@@ -16,6 +16,8 @@ Opening 3–5 repositories at once in JVM-based IDEs (Android Studio / IntelliJ)
 Pluminate combines a **Rust core** (tree-sitter structural editing, fast search, snippet engine) with a **native Qt 6** desktop shell:
 
 - **Multi-project workspace without the hang** — open multiple repositories side by side; adding 3 more projects only adds ~92 MB of RAM (~31 MB per project) in our [reproducible benchmark](benchmarks/README.md).
+- **Works even when Gradle sync fails (or is off)** — Rust + Tree-sitter syntax highlighting, structural selection, postfix completion, code generation, and project-wide search work immediately on any repo, even offline or mid-refactor.
+- **No AGP ↔ Android Studio version lock-in** — open and work across multiple repos on different Android Gradle Plugin (AGP) and Gradle versions in one IDE without juggling Stable, Beta, and Canary installs.
 - **Android, Gradle & Flutter workflows** — Gradle navigation & sync, Build Variants, and outdated dependency checks in `gradle/libs.versions.toml` with `Alt+Enter` fixes and one-click **Update All**.
 - **JetBrains-style fast coding (deterministic, zero-latency)** — `Alt+Enter` quick fixes, postfix completion (`.if`, `.for`, `.nn`, `.return`), `Cmd+N` deterministic Generate menu, `Alt+Up`/`Alt+Down` expand/shrink selection, LSP auto-completion/auto-import, signature help, and atomic single-step `Cmd+Z` undo.
 - **Built-in essentials** — integrated terminal, Git & GitHub tools, Markdown/Mermaid preview, and fast project-wide search.
