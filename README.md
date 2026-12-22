@@ -60,6 +60,7 @@ Pluminate combines a **Rust core** (tree-sitter structural editing, fast search,
 - **Android, Gradle & Flutter workflows** — Gradle navigation & sync, Build Variants, and outdated dependency checks in `gradle/libs.versions.toml` with `Alt+Enter` fixes and one-click **Update All**.
 - **JetBrains-style fast coding (no AI needed)** — `Alt+Enter` quick fixes, postfix completion (`.if`, `.for`, `.nn`, `.return`), `Cmd+N` deterministic Generate menu, `Alt+Up`/`Alt+Down` expand/shrink selection, LSP auto-completion/auto-import, signature help, and atomic single-step `Cmd+Z` undo.
 - **Built-in essentials** — integrated terminal, Git & GitHub tools, Markdown/Mermaid preview, and fast project-wide search.
+- **AI commit messages (optional)** — uses your own AI CLI (`agy`, `claude`, `codex`, `opencode`) or your own Gemini API key.
 - **Local-first** — no account required. Anonymous usage counts (totals only, no identifier) are on by default and can be switched off in Settings; crash reports are sent only if you opt in. See the [privacy policy](https://pluminate.com/privacy.html).
 
 ---
