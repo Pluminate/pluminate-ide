@@ -6,7 +6,7 @@ labels: bug
 ---
 
 ### Environment
-- **Pluminate version:** (e.g. v0.2.0)
+- **Pluminate version:** (e.g. v1.0.6)
 - **Edition:** Free / Lite / Pro
 - **OS & Architecture:** (e.g. macOS 15 arm64, Ubuntu 24.04 amd64, Windows 11 x64)
 
