@@ -69,6 +69,7 @@ Pluminate combines a **Rust core** (tree-sitter structural editing, fast search,
 
 Grab the latest direct download from [pluminate.com/download.html](https://pluminate.com/download.html) or directly from the [latest GitHub release](https://github.com/Pluminate/pluminate-ide/releases/latest):
 
+<!-- downloads:start -->
 | Platform | Asset | Size (v1.0.6) | Direct Link |
 |---|---|---|---|
 | **macOS** (Apple Silicon) | `Pluminate-arm64.dmg` | ~155 MB | [Download](https://github.com/Pluminate/pluminate-ide/releases/latest/download/Pluminate-arm64.dmg) |
@@ -76,6 +77,7 @@ Grab the latest direct download from [pluminate.com/download.html](https://plumi
 | **Windows** (x64 Installer) | `Pluminate-x64-setup.exe` | ~105 MB | [Download](https://github.com/Pluminate/pluminate-ide/releases/latest/download/Pluminate-x64-setup.exe) |
 | **Windows** (x64 Portable ZIP) | `Pluminate-x64.zip` | ~146 MB | [Download](https://github.com/Pluminate/pluminate-ide/releases/latest/download/Pluminate-x64.zip) |
 | **Linux** (Debian / Ubuntu, amd64) | `pluminate_amd64.deb` | ~23 MB | [Download](https://github.com/Pluminate/pluminate-ide/releases/latest/download/pluminate_amd64.deb) |
+<!-- downloads:end -->
 
 > macOS builds are signed and notarized by Apple.
 
