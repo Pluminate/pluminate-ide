@@ -9,6 +9,45 @@
 
 ---
 
+## Screenshots
+
+**Keep several projects open and search across them**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/shot-projects-search-dark.webp">
+  <img alt="Keep several projects open and search across them" src="screenshots/shot-projects-search-light.webp">
+</picture>
+
+**Kotlin completion with documentation**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/detail-kotlin-completion-dark.webp">
+  <img alt="Kotlin completion with documentation" src="screenshots/detail-kotlin-completion-light.webp">
+</picture>
+
+**Android Layout Inspector**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/detail-android-layout-dark.webp">
+  <img alt="Android Layout Inspector" src="screenshots/detail-android-layout-light.webp">
+</picture>
+
+**Outdated Gradle dependencies, with Update All**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/shot-gradle-versions-dark.webp">
+  <img alt="Outdated Gradle dependencies, with Update All" src="screenshots/shot-gradle-versions-light.webp">
+</picture>
+
+**Side-by-side Git diff**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/detail-git-diff-dark.webp">
+  <img alt="Side-by-side Git diff" src="screenshots/detail-git-diff-light.webp">
+</picture>
+
+---
+
 ## Why Pluminate?
 
 Opening 3–5 repositories at once in JVM-based IDEs (Android Studio / IntelliJ) routinely consumes 8–20 GB of RAM and makes your laptop hang. Lightweight text editors stay fast, but drop the everyday IDE workflows you rely on.
@@ -19,10 +58,9 @@ Pluminate combines a **Rust core** (tree-sitter structural editing, fast search,
 - **Works even when Gradle sync fails (or is off)** — Rust + Tree-sitter syntax highlighting, structural selection, postfix completion, code generation, and project-wide search work immediately on any repo, even offline or mid-refactor.
 - **No AGP ↔ Android Studio version lock-in** — open and work across multiple repos on different Android Gradle Plugin (AGP) and Gradle versions in one IDE without juggling Stable, Beta, and Canary installs.
 - **Android, Gradle & Flutter workflows** — Gradle navigation & sync, Build Variants, and outdated dependency checks in `gradle/libs.versions.toml` with `Alt+Enter` fixes and one-click **Update All**.
-- **JetBrains-style fast coding (deterministic, zero-latency)** — `Alt+Enter` quick fixes, postfix completion (`.if`, `.for`, `.nn`, `.return`), `Cmd+N` deterministic Generate menu, `Alt+Up`/`Alt+Down` expand/shrink selection, LSP auto-completion/auto-import, signature help, and atomic single-step `Cmd+Z` undo.
+- **JetBrains-style fast coding (no AI needed)** — `Alt+Enter` quick fixes, postfix completion (`.if`, `.for`, `.nn`, `.return`), `Cmd+N` deterministic Generate menu, `Alt+Up`/`Alt+Down` expand/shrink selection, LSP auto-completion/auto-import, signature help, and atomic single-step `Cmd+Z` undo.
 - **Built-in essentials** — integrated terminal, Git & GitHub tools, Markdown/Mermaid preview, and fast project-wide search.
-- **Optional AI on your terms** — `Cmd+K` inline diff editing, Fill-in-the-Middle (FIM) ghost-text supporting cloud or **local models (Ollama / MLX)**, and Next-Edit Prediction.
-- **Local-first & private** — no account required, no tracking, and no analytics by default.
+- **Local-first** — no account required. Anonymous usage counts (totals only, no identifier) are on by default and can be switched off in Settings; crash reports are sent only if you opt in. See the [privacy policy](https://pluminate.com/privacy.html).
 
 ---
 
@@ -30,13 +68,13 @@ Pluminate combines a **Rust core** (tree-sitter structural editing, fast search,
 
 Grab the latest direct download from [pluminate.com/download.html](https://pluminate.com/download.html) or directly from the [latest GitHub release](https://github.com/Pluminate/pluminate-ide/releases/latest):
 
-| Platform | Asset | Size (v0.2.0) | Direct Link |
+| Platform | Asset | Size (v1.0.6) | Direct Link |
 |---|---|---|---|
 | **macOS** (Apple Silicon) | `Pluminate-arm64.dmg` | ~155 MB | [Download](https://github.com/Pluminate/pluminate-ide/releases/latest/download/Pluminate-arm64.dmg) |
-| **Windows** (x64 Installer) | `Pluminate-x64-setup.exe` | ~96 MB | [Download](https://github.com/Pluminate/pluminate-ide/releases/latest/download/Pluminate-x64-setup.exe) |
-| **Windows** (x64 Portable ZIP) | `Pluminate-x64.zip` | ~137 MB | [Download](https://github.com/Pluminate/pluminate-ide/releases/latest/download/Pluminate-x64.zip) |
-| **Linux** (Debian / Ubuntu, amd64) | `pluminate_amd64.deb` | ~22.5 MB | [Download](https://github.com/Pluminate/pluminate-ide/releases/latest/download/pluminate_amd64.deb) |
-| **Linux** (Debian / Ubuntu, arm64) | `pluminate_arm64.deb` | ~21.9 MB | [Download](https://github.com/Pluminate/pluminate-ide/releases/latest/download/pluminate_arm64.deb) |
+| **macOS** (Intel) | `Pluminate-x86_64.dmg` | ~292 MB | [Download](https://github.com/Pluminate/pluminate-ide/releases/latest/download/Pluminate-x86_64.dmg) |
+| **Windows** (x64 Installer) | `Pluminate-x64-setup.exe` | ~105 MB | [Download](https://github.com/Pluminate/pluminate-ide/releases/latest/download/Pluminate-x64-setup.exe) |
+| **Windows** (x64 Portable ZIP) | `Pluminate-x64.zip` | ~146 MB | [Download](https://github.com/Pluminate/pluminate-ide/releases/latest/download/Pluminate-x64.zip) |
+| **Linux** (Debian / Ubuntu, amd64) | `pluminate_amd64.deb` | ~23 MB | [Download](https://github.com/Pluminate/pluminate-ide/releases/latest/download/pluminate_amd64.deb) |
 
 > macOS builds are signed and notarized by Apple.
 
@@ -48,7 +86,7 @@ Grab the latest direct download from [pluminate.com/download.html](https://plumi
 |---|---|---|
 | **Pluminate Free** | Direct download (macOS, Windows, Linux) | Full native IDE: Rust core, LSP, terminal, Git/GitHub, Android/Gradle/Flutter tools, `libs.versions.toml` version checks, fast search, no login required. |
 | **Pluminate Lite** | Mac App Store (sandboxed) | Focused editor with syntax highlighting, fast search, and Markdown preview. |
-| **Pluminate Pro** | Paid add-on modules | Inline `Cmd+K` AI diffs, local (Ollama/MLX) & cloud FIM ghost-text, Next-Edit Prediction, and advanced run/build tools. |
+| **Pluminate Pro** | Not yet available | AI add-ons: inline `Cmd+K` diffs, local (Ollama/MLX) and cloud ghost-text completion, Next-Edit Prediction. |
 
 ---
 
