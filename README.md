@@ -79,7 +79,13 @@ Grab the latest direct download from [pluminate.com/download.html](https://plumi
 | **Linux** (Debian / Ubuntu, amd64) | `pluminate_amd64.deb` | ~23 MB | [Download](https://github.com/Pluminate/pluminate-ide/releases/latest/download/pluminate_amd64.deb) |
 <!-- downloads:end -->
 
-> macOS builds are signed and notarized by Apple.
+> macOS builds are signed and notarized by Apple and need macOS 26 or later.
+
+### Homebrew (macOS)
+
+```sh
+brew install --cask pluminate/tap/pluminate
+```
 
 ---
 
