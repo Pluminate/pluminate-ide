@@ -74,6 +74,8 @@ Grab the latest direct download from [pluminate.com/download.html](https://plumi
 |---|---|---|---|
 | **macOS** (Apple Silicon) | `Pluminate-arm64.dmg` | ~168 MB | [Download](https://github.com/Pluminate/pluminate-ide/releases/latest/download/Pluminate-arm64.dmg) |
 | **macOS** (Intel) | `Pluminate-x86_64.dmg` | ~187 MB | [Download](https://github.com/Pluminate/pluminate-ide/releases/latest/download/Pluminate-x86_64.dmg) |
+| **Windows** (x64 Installer) | `Pluminate-x64-setup.exe` | ~105 MB | [Download](https://github.com/Pluminate/pluminate-ide/releases/latest/download/Pluminate-x64-setup.exe) |
+| **Windows** (x64 Portable ZIP) | `Pluminate-x64.zip` | ~147 MB | [Download](https://github.com/Pluminate/pluminate-ide/releases/latest/download/Pluminate-x64.zip) |
 | **Linux** (Debian / Ubuntu, amd64) | `pluminate_amd64.deb` | ~28 MB | [Download](https://github.com/Pluminate/pluminate-ide/releases/latest/download/pluminate_amd64.deb) |
 <!-- downloads:end -->
 
