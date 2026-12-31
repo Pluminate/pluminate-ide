@@ -70,7 +70,7 @@ Pluminate combines a **Rust core** (tree-sitter structural editing, fast search,
 Grab the latest direct download from [pluminate.com/download.html](https://pluminate.com/download.html) or directly from the [latest GitHub release](https://github.com/Pluminate/pluminate-ide/releases/latest):
 
 <!-- downloads:start -->
-| Platform | Asset | Size (v1.0.12) | Direct Link |
+| Platform | Asset | Size (v1.0.13) | Direct Link |
 |---|---|---|---|
 | **macOS** (Apple Silicon) | `Pluminate-arm64.dmg` | ~168 MB | [Download](https://github.com/Pluminate/pluminate-ide/releases/latest/download/Pluminate-arm64.dmg) |
 | **macOS** (Intel) | `Pluminate-x86_64.dmg` | ~187 MB | [Download](https://github.com/Pluminate/pluminate-ide/releases/latest/download/Pluminate-x86_64.dmg) |
