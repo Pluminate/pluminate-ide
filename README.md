@@ -1,6 +1,6 @@
 # Pluminate IDE
 
-**A native Rust + Qt 6 IDE built so you can keep multiple projects open at once without freezing your machine.**
+**A lightweight native IDE for Android, Kotlin and backend projects, built in Rust and Qt 6 so you can keep multiple projects open at once without freezing your machine.**
 
 - **Website & Downloads:** https://pluminate.com/download.html
 - **Latest Release:** https://github.com/Pluminate/pluminate-ide/releases/latest
